@@ -1,0 +1,359 @@
+/* معرفی فونت استعداد (Variable) */
+@font-face {
+    font-family: 'Estedad';
+    src: url('Font/Estedad-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* تنظیمات پایه */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Estedad', sans-serif;
+    background-color: #d2ffca;
+    color: #ffffff;
+    overflow-x: hidden;
+    line-height: 1.8;
+}
+
+.page-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 50px);
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ================= بخش بالایی ================= */
+.hero-section {
+    background: linear-gradient(180deg, #d2ffca 0%, #baffad 100%);
+    position: relative;
+    min-height: 52vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.header-logo {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 0;
+}
+
+.header-logo img {
+    display: block;
+    height: 82px;
+    width: auto;
+    object-fit: contain;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: flex-start; /* در RTL یعنی سمت راست */
+    align-items: flex-start;
+    flex: 1;
+    position: relative;
+    z-index: 3;
+    padding-top: 10px;
+}
+
+.typo-area {
+    width: 56%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.typo-img {
+    max-width: 100%;
+    width: 500px;
+    height: auto;
+    display: block;
+}
+
+.status-social-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: -35px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+    margin-right: 54px;
+}
+
+.status-text {
+    font-weight: 500; /* Medium */
+    font-size: 0.95rem;
+    color: #0a5e3e;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+}
+
+.social-icons img {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+/* ================= درخت سرو ================= */
+.tree-wrapper {
+    position: relative;
+    height: 0;
+    z-index: 4; /* بالاتر از متن تا در صورت هم‌پوشانی دیده شود */
+    pointer-events: none;
+}
+
+.tree-container {
+    position: relative;
+    display: flex;
+    justify-content: flex-end; /* در RTL یعنی سمت چپ */
+}
+
+.sarv-tree {
+    width: 360px; /* بزرگ‌تر در دسکتاپ */
+    height: auto;
+    display: block;
+    position: relative;
+    transform: translateY(-81%); /* قرارگیری روی مرز دو رنگ */
+    margin-left: 10px;
+}
+
+/* ================= بخش پایینی ================= */
+.about-section {
+    background: linear-gradient(180deg, #0d7f54 0%, #0a5e3e 100%);
+    flex: 1;
+    padding: 75px 0 45px;
+    position: relative;
+    z-index: 1;
+}
+
+.about-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    max-width: 1180px; /* فاصله کمتر از کناره‌ها */
+    padding: 0 20px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.about-logo {
+    flex-shrink: 0;
+}
+
+.about-logo img {
+    width: 62px;
+    height: auto;
+    display: block;
+    padding-top: 24px;
+}
+
+.about-text-area {
+    flex: 1;
+    text-align: right;
+}
+
+.brand-title {
+    font-weight: 800; /* ExtraBold */
+    font-size: 2rem;
+    color: #f7dc1e;
+    margin-bottom: 14px;
+}
+
+.brand-description {
+    font-weight: 400; /* Regular */
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 2;
+    margin-bottom: 24px;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* در حالت LTR یعنی سمت چپ */
+    direction: ltr; /* چپ به راست شدن کل ردیف و آیکون‌ها */
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 400; /* Regular */
+    font-size: 1rem;
+    transition: opacity 0.2s ease;
+}
+
+.contact-item:hover {
+    opacity: 0.85;
+}
+
+.contact-item img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+/* ================= فوتر ================= */
+.site-footer {
+    background-color: #d2ffca;
+    color: #0a5e3e;
+    text-align: center;
+    padding: 12px 16px;
+    font-weight: 500; /* Medium */
+    font-size: 0.9rem;
+}
+
+/* ================= حالت موبایل (ریسپانسیو) ================= */
+@media (max-width: 992px) {
+    .typo-area {
+        width: 64%;
+    }
+
+    .sarv-tree {
+        width: 260px;
+    }
+
+    .about-logo img {
+        width: 85px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 58vh;
+        padding-bottom: 165px;
+    }
+
+    .header-logo img {
+        height: 70px;
+    }
+
+    .hero-content {
+        justify-content: center;
+        padding-top: 6px;
+    }
+
+    .typo-area {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .typo-img {
+        width: 100%;
+        max-width: 340px;
+        margin-left: 20px;
+    }
+
+    .status-social-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        margin-top: -23px;
+        margin-right: -65px;
+        margin-bottom: 0;
+    }
+
+    .status-text {
+        font-size: 0.70rem;
+    }
+
+    .social-icons img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .tree-container {
+        justify-content: flex-end; /* سمت چپ */
+    }
+
+    .sarv-tree {
+        width: 380px; /* بزرگ‌تر تا نوک آن روی متن بالا بیفتد */
+        transform: translateY(-87%);
+        margin-left: 35px;
+    }
+
+    .about-section {
+        padding: 40px 0 36px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 0;
+        padding: 0 18px; /* فاصله کمتر از کناره‌ها در موبایل */
+    }
+
+    .about-logo {
+        display: none;
+    }
+
+    .about-text-area {
+        padding-top: 20px;
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .brand-title {
+        font-size: 1.7rem;
+        margin-bottom: 12px;
+    }
+
+    .brand-description {
+        font-size: 0.92rem;
+        line-height: 1.9;
+        margin-bottom: 22px;
+    }
+
+    .contact-info {
+        justify-content: flex-start; /* سمت چپ در حالت LTR */
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    .contact-item {
+        font-size: 0.8rem;
+        gap: 5px;
+        white-space: nowrap;
+    }
+
+    .contact-item img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .site-footer {
+        font-size: 0.8rem;
+    }
+}
