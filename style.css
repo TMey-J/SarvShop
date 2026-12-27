@@ -39,7 +39,7 @@ body {
 
 /* ================= بخش بالایی ================= */
 .hero-section {
-    background: linear-gradient(180deg, #d2ffca 0%, #baffad 100%);
+    background: linear-gradient(90deg, #d2ffca 0%, #baffad 100%);
     position: relative;
     min-height: 52vh;
     display: flex;
@@ -147,7 +147,7 @@ body {
 
 /* ================= بخش پایینی ================= */
 .about-section {
-    background: linear-gradient(180deg, #0d7f54 0%, #0a5e3e 100%);
+    background: linear-gradient(90deg, #0d7f54 0%, #0a5e3e 100%);
     flex: 1;
     padding: 75px 0 45px;
     position: relative;
@@ -183,7 +183,7 @@ body {
 .brand-title {
     font-weight: 800; /* ExtraBold */
     font-size: 2rem;
-    color: #f7dc1e;
+    color: #ffcf00;
     margin-bottom: 14px;
 }
 
@@ -208,10 +208,10 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: #ffffff;
+    color: #baffad;
     text-decoration: none;
     font-weight: 400; /* Regular */
-    font-size: 1rem;
+    font-size: 1.2rem;
     transition: opacity 0.2s ease;
 }
 
@@ -227,7 +227,7 @@ body {
 
 /* ================= فوتر ================= */
 .site-footer {
-    background-color: #d2ffca;
+    background-color: #ffffff;
     color: #0a5e3e;
     text-align: center;
     padding: 12px 16px;
@@ -270,13 +270,11 @@ body {
         align-items: center;
         text-align: center;
     }
-    .social-icons {
-	gap: 13px;
-    }
+
     .typo-img {
         width: 100%;
-        max-width: 283px;
-        margin-left: -39px;
+        max-width: 340px;
+        margin-left: 20px;
     }
 
     .status-social-row {
@@ -293,8 +291,8 @@ body {
     }
 
     .social-icons img {
-        width: 20px;
-        height: 20px;
+        width: 24px;
+        height: 24px;
     }
 
     .tree-container {
@@ -304,7 +302,7 @@ body {
     .sarv-tree {
         width: 380px; /* بزرگ‌تر تا نوک آن روی متن بالا بیفتد */
         transform: translateY(-87%);
-        margin-left: 15px;
+        margin-left: 35px;
     }
 
     .about-section {
@@ -345,7 +343,7 @@ body {
     }
 
     .contact-item {
-        font-size: 0.8rem;
+        font-size: 0.9rem;
         gap: 5px;
         white-space: nowrap;
     }
@@ -356,6 +354,6 @@ body {
     }
 
     .site-footer {
-        font-size: 0.8rem;
+        font-size: 0.65rem;
     }
 }
